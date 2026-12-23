@@ -51,7 +51,7 @@
     "@vercel/sdk": "^1.18.7",
     "ai": "7.0.130",
     "autoprefixer": "10.6.1",
-    "better-auth": "1.7.10",
+    "better-auth": "1.7.16",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "date-fns": "^4.1.0",
