@@ -23,7 +23,7 @@ export const auth = betterAuth({
   secret: ENV.AUTH_SECRET,
   database: drizzleAdapter(db, { provider: "pg", usePlural: true, schema }),
   session: {
-    expiresIn: 60 * 60 * 24 * 30,
+    expiresIn: 60 * 60 * 24 * 365,
     updateAge: 60 * 60 * 24,
     cookieCache: { enabled: true, maxAge: 60 * 5 },
   },
