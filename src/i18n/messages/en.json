@@ -2,7 +2,7 @@
   "header": {
     "menu": {
       "changelog": "Changelog",
-      "publicBookmarks": "Public bookmarks",
+      "publicBookmarks": "Bookmark lists",
       "bugReport": "Report a bug (GitHub)",
       "tools": "Tools",
       "credit": "Credits",
@@ -151,7 +151,7 @@
     "performance": {
       "metaTitle": "PP Ranking | YTyping",
       "metaDescription": "Ranking by total Performance Points across all maps",
-      "title": "YTyping Skill Ranking",
+      "title": "YTyping User Ranking",
       "calcLink": "How PP is calculated",
       "rank": "Rank",
       "player": "Player",
@@ -432,7 +432,7 @@
       "modeKana": "Kana",
       "modeFlick": "Flick",
       "loadingResult": "Loading result data...",
-      "practiceStart": "Start in practice mode",
+      "practiceStart": "Practice mode",
       "start": "Press Enter / click the video to start",
       "speedHint": "Speeds below 1.00x start practice mode.",
       "speed": "x",
@@ -441,7 +441,7 @@
     },
     "scene": {
       "confirmPractice": "Switch to practice mode?",
-      "confirmPlay": "Switch to ranked play? If you agree, playback restarts from the beginning."
+      "confirmPlay": "Switch to ranked play?"
     },
     "hotkey": {
       "timeOffset": "Timing offset: {value}"
@@ -569,7 +569,7 @@
     "ranking": {
       "underReview": "Records under review (visible only to you; not counted in the ranking)",
       "rank": "Rank",
-      "clearRate": "Clear rate",
+      "clearRate": "Rate",
       "name": "Name",
       "mode": "Mode",
       "time": "Time",
