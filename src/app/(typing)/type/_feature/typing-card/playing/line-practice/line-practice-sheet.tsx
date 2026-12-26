@@ -114,7 +114,7 @@ export const PracticeLineSheet = () => {
         side="right"
         className="flex min-h-0 flex-col gap-0 rounded-l-sm border-y"
         style={sheetStyle}
-        overlayClassName="bg-transparent"
+        overlayClassName="pointer-events-none bg-transparent"
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
       >
