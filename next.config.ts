@@ -14,6 +14,7 @@ const nextConfig: NextConfig = {
   reactCompiler: true,
   compiler: { removeConsole: process.env.NODE_ENV === "production" },
   allowedDevOrigins: ["192.168.11.2"],
+  experimental: { agentUpgrade: "security" },
   images: {
     minimumCacheTTL: 2678400, // 31 days
     remotePatterns: [
