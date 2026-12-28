@@ -5,6 +5,13 @@ export const decodeText = (buffer: ArrayBuffer): string => {
     return decode(buffer, bomEncoding);
   }
 
+  // 全角アポストロフィなどは Shift_JIS と誤読すると漢字になり高得点になるため、正しい UTF-8 はスコア比較せず採用する
+  // NUL を含む場合は BOM なし UTF-16 の可能性があるのでスコア比較に回す
+  const utf8Text = tryDecode(buffer, "utf-8");
+  if (utf8Text !== null && !utf8Text.includes("\0")) {
+    return utf8Text;
+  }
+
   const candidates = ["utf-8", "shift_jis", "euc-jp", "utf-16le", "utf-16be"]
     .map((encoding) => {
       const text = tryDecode(buffer, encoding);
